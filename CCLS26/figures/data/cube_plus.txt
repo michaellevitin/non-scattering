@@ -1,0 +1,5 @@
+Columns of cube_plus.csv: colatitude, longitude, rho, x, y, z
+
+Non-scattering domain in R^3 on the branch bifurcating from the unit ball with the symmetry of the cube, eps = 0.2.
+Domain: r < rho(omega) in the variable y = x / k; the physical domain is k times larger (k in the json file).
+Grid of 91 colatitudes x 181 longitudes (2 degree steps), colatitude varying slowest.

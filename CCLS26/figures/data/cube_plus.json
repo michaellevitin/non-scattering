@@ -1,0 +1,72 @@
+{
+ "description": "rho(omega) = sum_i polynomial[i] * I4^a_i * I6^b_i on the unit sphere, (a_i, b_i) = exponents[i], I4 = x^4+y^4+z^4, I6 = (x y z)^2; rho = 1 + eps*(I4 - 3/5) + harmonics of degree 6, ..., 12",
+ "eps": 0.2,
+ "exponents": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   3,
+   0
+  ]
+ ],
+ "polynomial": [
+  0.8436810373251495,
+  0.3097606280301328,
+  0.34907300500415867,
+  -0.09907471057261234,
+  -0.1708700951551055,
+  -0.03515430884909778,
+  0.023988654053652678
+ ],
+ "harmonic_degrees": [
+  6,
+  8,
+  10,
+  12,
+  12
+ ],
+ "harmonic_coefficients": [
+  0.0007596689064778743,
+  -0.0009437404204131256,
+  -9.610650782548918e-06,
+  1.0486837293764577e-05,
+  5.7144398263085285e-05
+ ],
+ "k": 2.291283873736819,
+ "kappa": 8.115995739366902,
+ "sigma": 12.54659339320099,
+ "k_star": 2.4258529783186553,
+ "kappa_star": 8.182561452571242,
+ "sigma_star": 11.377572155785789,
+ "residual_of_moment_identities": 2.5700457360346853e-15,
+ "colour_range": 0.07933333320100877,
+ "min_principal_curvature": 0.10609923343942916,
+ "max_principal_curvature": 1.5506870324365707,
+ "check_first_order": {
+  "slope_formula": 0.3736751666369949,
+  "slope_numerical": 0.3736170645344594,
+  "note": "d(sigma)/d(eps) / sigma_* at eps = 0; numerical: (sigma/sigma_* - 1) / eps at eps = 0.01, 0.02, extrapolated to eps = 0"
+ }
+}

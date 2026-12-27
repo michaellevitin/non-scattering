@@ -1,0 +1,8 @@
+Columns of tenfold.csv: t, x, y, nu_x, nu_y, polar_angle, h2_offcentre, h2_centred, x_offcentre, y_offcentre, x_centred, y_centred
+
+Tenfold Schiffer domain D (mu = 1) and the first-order shape of the non-scattering domains continued from it.
+(x, y) = P(e^(it)) boundary of D, (nu_x, nu_y) unit outward normal, polar_angle = arg(x + i y).
+h2_offcentre, h2_centred: coefficient h_2 of k^2 in the normal displacement h = k^2 h_2 + O(k^3),
+for a centre near a critical circle (body direction b = (1, 0)) and for the centred domain.
+(x_*, y_*) = (x, y) + k^2 h_2 nu with k = 0.05: the first-order approximations; the off-centre curve is drawn in tenfold_offcentre_domain.pdf.
+All lengths in the variable y; the physical domain is x_0 + k R D_h.

@@ -1,0 +1,8 @@
+Columns of quadrupole3d.csv: theta, rho, difference, second_order, distance_from_axis, height
+
+Non-scattering body of revolution in R^3 on the branch bifurcating from the unit ball, m = 2, eps = 0.06.
+Domain: r < rho(theta), theta = angle from the axis of symmetry, in the variable y = x / k;
+the physical domain is k times larger (k in the json file).
+difference = rho - 1 (plotted in quadrupole3d_difference.pdf);
+second_order = 1 + eps P_2(cos theta) + (3/2 + 2 kappa_*^2/21) eps^2 P_4(Y^2), the approximation (quad-radius) of the paper;
+(distance_from_axis, height): the meridian curve.

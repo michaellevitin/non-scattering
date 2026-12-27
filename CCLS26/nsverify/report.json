@@ -1,0 +1,1182 @@
+[
+ {
+  "ident": "geometry.J4.value.30.52",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "0.02134 < J_4(30.52) < 0.02135  (partial sums 64, 65)",
+  "status": "PASS",
+  "value": "(0.021348349715944, 0.021348349715944)",
+  "bound": "(0.02134, 0.02135)",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.arb.30.52",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "ball arithmetic agrees with the rational enclosure at 30.52",
+  "status": "PASS",
+  "value": "[0.0213483497159441 +/- 3.03e-17]",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.value.33.42",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "0.01607 < J_4(33.42) < 0.01608  (partial sums 64, 65)",
+  "status": "PASS",
+  "value": "(0.016074034085915, 0.016074034085915)",
+  "bound": "(0.01607, 0.01608)",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.arb.33.42",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "ball arithmetic agrees with the rational enclosure at 33.42",
+  "status": "PASS",
+  "value": "[0.0160740340859150 +/- 9.86e-18]",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.length",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "the radial interval is shorter than pi",
+  "status": "PASS",
+  "value": "2.9",
+  "bound": "3.14",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.sign",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "J_4 has the same sign at both end points, so no zero in between",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.concave",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "1 - 63/(4 r^2) > 0 on the interval, so sqrt(r)|J_4| is concave",
+  "status": "PASS",
+  "value": "0.983091250135",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "geometry.J4.lower",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "|J_4| > 0.008 on the interval",
+  "status": "PASS",
+  "value": "0.01607403",
+  "bound": "0.008",
+  "note": ""
+ },
+ {
+  "ident": "geometry.m3",
+  "prop": "B.1(ii)",
+  "section": "S3.2",
+  "statement": "(2 pi/12) 30^4 (0.008) > 3000, and b > 30",
+  "status": "PASS",
+  "value": "3391.2",
+  "bound": "3000",
+  "note": ""
+ },
+ {
+  "ident": "geometry.radii",
+  "prop": "B.1(i)",
+  "section": "S3.2",
+  "statement": "p_0 -+ (sum |p_j|/(10j+1) + eta_p) lies in (30.52, 33.42)",
+  "status": "PASS",
+  "value": "(30.5239999843, 33.4110000157)",
+  "bound": "(30.52, 33.42)",
+  "note": ""
+ },
+ {
+  "ident": "geometry.star",
+  "prop": "B.1(i)",
+  "section": "S3.2",
+  "statement": "Re(w P'/P) >= 1 - 20.755/30.52 > 0 on the unit circle",
+  "status": "PASS",
+  "value": "0.31995412844",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "geometry.data.p0",
+  "prop": "B.1(i)",
+  "section": "S3.2",
+  "statement": "31.967 < p_0 < 31.968",
+  "status": "PASS",
+  "value": "31.96700727715839",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "geometry.data.weighted",
+  "prop": "B.1(i)",
+  "section": "S3.2",
+  "statement": "sum_{j>=1} |p_j|/(10j+1) < 1.443",
+  "status": "PASS",
+  "value": "1.442779867591851",
+  "bound": "1.443",
+  "note": ""
+ },
+ {
+  "ident": "geometry.data.l1",
+  "prop": "B.1(i)",
+  "section": "S3.2",
+  "statement": "sum_{j>=1} |p_j| + eta_p < 20.755",
+  "status": "PASS",
+  "value": "20.75305055765253",
+  "bound": "20.754",
+  "note": ""
+ },
+ {
+  "ident": "geometry.nonconvex.det",
+  "prop": "B.1(iii)",
+  "section": "S4.3",
+  "statement": "2 r_+ sin(pi/10) (r_- - r_+ cos(pi/10)) < -14 for r_+ > 33.4, r_- < 31.03",
+  "status": "PASS",
+  "value": "-15.13825608",
+  "bound": "-14",
+  "note": ""
+ },
+ {
+  "ident": "geometry.rays.plus",
+  "prop": "B.1(iii)",
+  "section": "S4.3",
+  "statement": "r_+ = |P(1)| > 33.4",
+  "status": "PASS",
+  "value": "33.40978712910024",
+  "bound": "33.4",
+  "note": ""
+ },
+ {
+  "ident": "geometry.rays.minus",
+  "prop": "B.1(iii)",
+  "section": "S4.3",
+  "statement": "r_- = |P(exp(i pi/10))| < 31.03",
+  "status": "PASS",
+  "value": "31.02479911138629",
+  "bound": "31.03",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.data",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "31 positive centre coefficients",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.recurrence",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "multiplication by z on disk polynomials, and their norms (exact, degree <= 14)",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.const.A",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "A = sum p_j + eta_p < 53",
+  "status": "PASS",
+  "value": "52.72005785",
+  "bound": "53",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.const.tail",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "A^2 gamma_H^2 < 0.14",
+  "status": "PASS",
+  "value": "0.1398020472",
+  "bound": "0.14",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.const.corr0",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "Schur correction on L_0: S b_H^2 < 0.000055",
+  "status": "PASS",
+  "value": "5.436784935e-05",
+  "bound": "0.000055",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.const.corr1",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "Schur correction on L_1: 2 S (A^2/43)^2 < 0.489",
+  "status": "PASS",
+  "value": "0.4886073179",
+  "bound": "0.489",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.const.trunc",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "truncation to p_18: A (eta_p + sum_{j>=19} p_j) < 1.72e-6",
+  "status": "PASS",
+  "value": "1.71094573e-06",
+  "bound": "1.72e-6",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.assembly",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "rounding error of the assembled Gram matrix is below 1e-8",
+  "status": "PASS",
+  "value": "7.83622688641e-09",
+  "bound": "1e-8",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.shift.lower",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "G - 0.0001 lies strictly below the compression of B to L",
+  "status": "PASS",
+  "value": "1.72783622689e-06",
+  "bound": "0.0001",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.shift.upper",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "G + (0.0002 on L_0, 0.49 on L_1) lies strictly above the Schur complement",
+  "status": "PASS",
+  "value": "5.67278362269e-05, 0.489001727836",
+  "bound": "0.0002, 0.49",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.char.0",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "dim L = 1009; eigenvalues above one: lower count 25, upper count 26",
+  "status": "PASS",
+  "value": "dim 1009, lower 25, upper 26",
+  "bound": "",
+  "note": "||U^T U - I|| <= [8.90e-14 +/- 8.60e-18], residual <= [1.44e-12 +/- 4.35e-15], min |eigenvalue| = [0.000100000 +/- 2e-14]; ||U^T U - I|| <= [8.84e-14 +/- 4.76e-17], residual <= [1.93e-12 +/- 3.42e-15], min |eigenvalue| = [0.000448118 +/- 2.22e-10]"
+ },
+ {
+  "ident": "spectrum.char.1",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "dim L = 994; eigenvalues above one: lower count 24, upper count 25",
+  "status": "PASS",
+  "value": "dim 994, lower 24, upper 25",
+  "bound": "",
+  "note": "||U^T U - I|| <= [8.73e-14 +/- 1.10e-17], residual <= [3.81e-13 +/- 1.99e-16], min |eigenvalue| = [0.000100000 +/- 2e-14]; ||U^T U - I|| <= [8.58e-14 +/- 3.86e-17], residual <= [1.47e-12 +/- 2.77e-15], min |eigenvalue| = [0.000249362 +/- 2.76e-10]"
+ },
+ {
+  "ident": "spectrum.char.2",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "dim L = 1008; eigenvalues above one: lower count 24, upper count 24",
+  "status": "PASS",
+  "value": "dim 1008, lower 24, upper 24",
+  "bound": "",
+  "note": "||U^T U - I|| <= [9.03e-14 +/- 3.47e-17], residual <= [3.42e-13 +/- 1.28e-16], min |eigenvalue| = [0.0244652 +/- 1.44e-9]; ||U^T U - I|| <= [8.69e-14 +/- 4.97e-18], residual <= [6.85e-13 +/- 1.46e-16], min |eigenvalue| = [0.0170183 +/- 6.80e-9]"
+ },
+ {
+  "ident": "spectrum.char.3",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "dim L = 994; eigenvalues above one: lower count 24, upper count 24",
+  "status": "PASS",
+  "value": "dim 994, lower 24, upper 24",
+  "bound": "",
+  "note": "||U^T U - I|| <= [8.84e-14 +/- 2.49e-17], residual <= [2.19e-13 +/- 4.16e-16], min |eigenvalue| = [0.00840638 +/- 2.54e-9]; ||U^T U - I|| <= [8.59e-14 +/- 4.36e-17], residual <= [3.27e-13 +/- 4.39e-16], min |eigenvalue| = [0.0143793 +/- 1.61e-8]"
+ },
+ {
+  "ident": "spectrum.char.4",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "dim L = 1008; eigenvalues above one: lower count 24, upper count 24",
+  "status": "PASS",
+  "value": "dim 1008, lower 24, upper 24",
+  "bound": "",
+  "note": "||U^T U - I|| <= [8.87e-14 +/- 4.98e-17], residual <= [1.94e-13 +/- 1.97e-16], min |eigenvalue| = [0.0186115 +/- 2.30e-8]; ||U^T U - I|| <= [8.66e-14 +/- 4.44e-17], residual <= [2.84e-13 +/- 1.59e-16], min |eigenvalue| = [0.0165954 +/- 2.40e-8]"
+ },
+ {
+  "ident": "spectrum.char.5",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "dim L = 994; eigenvalues above one: lower count 24, upper count 24",
+  "status": "PASS",
+  "value": "dim 994, lower 24, upper 24",
+  "bound": "",
+  "note": "||U^T U - I|| <= [8.96e-14 +/- 3.20e-17], residual <= [2.19e-13 +/- 3.03e-16], min |eigenvalue| = [0.00658086 +/- 2.58e-9]; ||U^T U - I|| <= [8.77e-14 +/- 1.48e-17], residual <= [1.93e-13 +/- 9.21e-17], min |eigenvalue| = [0.00598872 +/- 4.65e-9]"
+ },
+ {
+  "ident": "spectrum.multiplicity",
+  "prop": "B.2(i)",
+  "section": "S3.1",
+  "statement": "sum over the ten characters of (upper - lower) is at most 3",
+  "status": "PASS",
+  "value": "3",
+  "bound": "3",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.gap.error",
+  "prop": "B.2(ii)",
+  "section": "S4.1",
+  "statement": "error of the finite matrix approximation is below 0.00001172",
+  "status": "PASS",
+  "value": "1.72783622689e-06",
+  "bound": "0.00001172",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.gap.lower",
+  "prop": "B.2(ii)",
+  "section": "S4.1",
+  "statement": "G - 0.0001 lies below (compression of B) - eps",
+  "status": "PASS",
+  "value": "8.17278362269e-05",
+  "bound": "0.0001",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.gap.upper",
+  "prop": "B.2(ii)",
+  "section": "S4.1",
+  "statement": "G + (0.0002, 0.49) lies above (Schur complement at level 1 - eps) + eps",
+  "status": "PASS",
+  "value": "0.000136732952982, 0.4891272204",
+  "bound": "0.0002, 0.49",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.gap.window",
+  "prop": "B.2(ii)",
+  "section": "S4.1",
+  "statement": "eps/(1 + eps) > 0.000079, so |1/nu - 1| > 0.000079 when |nu - 1| > eps",
+  "status": "PASS",
+  "value": "7.999360051e-05",
+  "bound": "0.000079",
+  "note": ""
+ },
+ {
+  "ident": "spectrum.gap.count",
+  "prop": "B.2(ii)",
+  "section": "S4.1",
+  "statement": "the counts of the table leave room for exactly the three eigenvalues at one (uses the certified counts spectrum.char.*)",
+  "status": "PASS",
+  "value": "3",
+  "bound": "3",
+  "note": ""
+ },
+ {
+  "ident": "centred.L",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "1135 P/(8b) < L = 242.05",
+  "status": "PASS",
+  "value": "242.0489489",
+  "bound": "242.05",
+  "note": ""
+ },
+ {
+  "ident": "centred.J",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "1135 W/(4b^2) < J = 8.772",
+  "status": "PASS",
+  "value": "8.77193655",
+  "bound": "8.772",
+  "note": ""
+ },
+ {
+  "ident": "centred.G",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "1135/(32b^2) < G = 0.035",
+  "status": "PASS",
+  "value": "0.03470900158",
+  "bound": "0.035",
+  "note": ""
+ },
+ {
+  "ident": "centred.columns",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "Z_g + L r + G r^2 < Z_p, and 2J < L",
+  "status": "PASS",
+  "value": "0.5441775841",
+  "bound": "0.621",
+  "note": ""
+ },
+ {
+  "ident": "centred.margin",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "r - (Y + Z_p r + J r^2) > 5.6637e-4",
+  "status": "PASS",
+  "value": "0.000566375111",
+  "bound": "5.6637e-4",
+  "note": ""
+ },
+ {
+  "ident": "centred.lipschitz0",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "max{Z_g + L r + G r^2, Z_p + L r + 2G r^2} < 0.996179",
+  "status": "PASS",
+  "value": "0.9961776682",
+  "bound": "0.996179",
+  "note": ""
+ },
+ {
+  "ident": "centred.M",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "||p||_rho <= P + r/(2b) < M = 54.539 on the ball",
+  "status": "PASS",
+  "value": "54.53802424",
+  "bound": "54.539",
+  "note": ""
+ },
+ {
+  "ident": "centred.Q",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "||Q_p - b||_rho <= (P - b)/11 + r/(2b) < 2.052 and ||Q_p||_rho < 34.020",
+  "status": "PASS",
+  "value": "2.051933335",
+  "bound": "2.052",
+  "note": ""
+ },
+ {
+  "ident": "centred.H",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "||H||_rho < 1158 and ||H - c||_rho < 646.4",
+  "status": "PASS",
+  "value": "1157.3604, 646.383888",
+  "bound": "1158, 646.4",
+  "note": ""
+ },
+ {
+  "ident": "centred.d",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "c = b^2/2 <= 511, so d_-(t) = 1 - 511t/4 <= d(t)",
+  "status": "PASS",
+  "value": "510.976512",
+  "bound": "511",
+  "note": ""
+ },
+ {
+  "ident": "centred.perturbation",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "1135 M^2 E(t) < 5.456e-4 at t = 1e-12, and this is below the margin",
+  "status": "PASS",
+  "value": "0.0005455713545",
+  "bound": "5.456e-4",
+  "note": ""
+ },
+ {
+  "ident": "centred.perturbation.deriv",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "1135 (M E/b + M^2 t 34.020/(4 b d_- (1 - z_t))) < 1.22e-6 at t = 1e-12",
+  "status": "PASS",
+  "value": "1.211146451e-06",
+  "bound": "1.22e-6",
+  "note": ""
+ },
+ {
+  "ident": "centred.contraction",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "Lipschitz constant 0.996179 + 1.22e-6 < 0.996181 < 1",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "centred.displacement",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "||p - p_centre||_rho <= r/(2b) < 0.00002425",
+  "status": "PASS",
+  "value": "2.424375137e-05",
+  "bound": "0.00002425",
+  "note": ""
+ },
+ {
+  "ident": "centred.univalence",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "p_0 > 31, sum_{j>=1}|p_j|/p_0 < 0.65 and |p_1| > 12.15 on the ball",
+  "status": "PASS",
+  "value": "0.6492332716",
+  "bound": "0.65",
+  "note": ""
+ },
+ {
+  "ident": "centred.centre.p0",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "31.967 < p_0 < 31.968",
+  "status": "PASS",
+  "value": "31.96700727715839",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "centred.centre.tail",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "sum_{j>=1} |p_j| < 20.754",
+  "status": "PASS",
+  "value": "20.75305055765253",
+  "bound": "20.754",
+  "note": ""
+ },
+ {
+  "ident": "centred.centre.p1",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "|p_1| > 12.16",
+  "status": "PASS",
+  "value": "12.16642880650457",
+  "bound": "12.16",
+  "note": ""
+ },
+ {
+  "ident": "centred.centre.P",
+  "prop": "B.3",
+  "section": "S2",
+  "statement": "the quoted bound P < 54.538 agrees with sum_j 1.05^j |p_j|",
+  "status": "PASS",
+  "value": "54.5376092626",
+  "bound": "54.538",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.weight",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "rho^10 < 1.002 < 1.05",
+  "status": "PASS",
+  "value": "1.00100045",
+  "bound": "1.002",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.p",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "||p||_Y < 53",
+  "status": "PASS",
+  "value": "52.7552571",
+  "bound": "53",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.Tp",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "||Tp||_Y < 354",
+  "status": "PASS",
+  "value": "352.418241",
+  "bound": "354",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.P",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "||P||_Y < 33.5",
+  "status": "PASS",
+  "value": "33.41506093",
+  "bound": "33.5",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.re",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "p(0) > 31.9 and Re p >= 2 p(0) - ||p||_Y > 10",
+  "status": "PASS",
+  "value": "10.8",
+  "bound": "10",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.field",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "||1 + W_0||_Y < 31.592 < 32",
+  "status": "PASS",
+  "value": "31.59100013",
+  "bound": "31.592",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.ref.g0",
+  "prop": "B.4",
+  "section": "S4.1",
+  "statement": "||g_0||_Y <= 53^2 (31.592) < 89000, and < 95000 at the weight 1.05",
+  "status": "PASS",
+  "value": "88741.928, 93970.484",
+  "bound": "89000, 95000",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.pc",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||1 - p c||_Y < 1e-9 (c: Taylor polynomial of 1/p, degree 20)",
+  "status": "PASS",
+  "value": "7.08882e-10",
+  "bound": "1e-9",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.Tpc",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||T(1 - p c)||_Y < 4e-6",
+  "status": "PASS",
+  "value": "3.17083e-06",
+  "bound": "4e-6",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.1/p",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||1/p||_Y < 0.04431",
+  "status": "PASS",
+  "value": "0.04428508024",
+  "bound": "0.04431",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.T(1/p)",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||T(1/p)||_Y < 0.156",
+  "status": "PASS",
+  "value": "0.1549149965",
+  "bound": "0.156",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.ell",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "|l| < 0.002, from 2 (0.04431)^2 < (0.002 * 31.9)^2",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.z",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||z||_2 <= 0.04431/0.000079 < 561",
+  "status": "PASS",
+  "value": "560.88608",
+  "bound": "561",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.grad",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "561^2 + 0.04431 * 561 < 562^2",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.H2",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||H||_2 <= 53 (0.04431 + 561) < 30000",
+  "status": "PASS",
+  "value": "29735.348",
+  "bound": "30000",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.bf",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||b_f||_Y <= 1 + 0.002 * 53 * rho * 89000 < 20000",
+  "status": "PASS",
+  "value": "9435.9434",
+  "bound": "20000",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.lowmodes",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "(log(200)/2 + sum_{n<250} rho^(2n)/(2n))^(1/2) < 2.47",
+  "status": "PASS",
+  "value": "[2.3922186 +/- 1.36e-8]",
+  "bound": "2.47",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.Z",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||Z||_Y <= (2.47 * 562 + 30000/400 + 20000/250^2)/(1 - 53^2/250^2) < 1600",
+  "status": "PASS",
+  "value": "1532.329",
+  "bound": "1600",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.HY",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||H||_Y <= 20000 + 53^2 * 1600 < 4.52e6",
+  "status": "PASS",
+  "value": "4514400",
+  "bound": "4.52e6",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.NZ",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||N_Z||_Y <= (1/4 + sum_{n<1000} rho^(2n)/(2(n+1)))^(1/2) 30000 + 4.52e6/1002 < 70000",
+  "status": "PASS",
+  "value": "[61409.809 +/- 2.30e-4]",
+  "bound": "70000",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.a",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||a||_Y <= 70000 (0.04431)^2 < 138",
+  "status": "PASS",
+  "value": "137.43633",
+  "bound": "138",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.Ta",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||Ta||_Y <= 4.52e6 (0.04431)^2 + 70000 * 2 (0.156)(0.04431) < 9900",
+  "status": "PASS",
+  "value": "9842.1904",
+  "bound": "9900",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.pdot",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||p'||_Y <= (53 + 354) 138 + 53 * 9900 < 590000",
+  "status": "PASS",
+  "value": "580866",
+  "bound": "590000",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.green",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "(1/16 + sum_{n=10,20,..,390} rho^(2n)/4 (1/(2n-2) + 1/(2n+2)))^(1/2) < 0.44",
+  "status": "PASS",
+  "value": "[0.41368108 +/- 3.32e-9]",
+  "bound": "0.44",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.dW",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||zeta d_zeta W_0||_Y <= 0.44 * 53 * 34 + 95000 (rho^10/1.05)^40/398 < 850",
+  "status": "PASS",
+  "value": "828.16901",
+  "bound": "850",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.Kg",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||K g'||_Y <= 1600 + 2 * 138 * 850 < 240000",
+  "status": "PASS",
+  "value": "236200",
+  "bound": "240000",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.inv.gdot",
+  "prop": "B.4",
+  "section": "S4.2",
+  "statement": "||g'||_Y <= 4.52e6 + 53^2 * 2 * 138 * 850 + 2 * 53 * 590000 * 31.592 < 2.7e9",
+  "status": "PASS",
+  "value": "2639275080",
+  "bound": "2.7e9",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.TD",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "T_D = L^2/Sigma = (k_0 L)^2 < 1e-14",
+  "status": "PASS",
+  "value": "1.156e-19",
+  "bound": "1e-14",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.xy",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||x||_Y, ||y||_Y <= (33.5 + rho C_p 2r)/L < 1",
+  "status": "PASS",
+  "value": "0.9852941178",
+  "bound": "1",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.z",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||z||_Y <= 2 S_0 + ||x||_Y <= 1.15",
+  "status": "PASS",
+  "value": "1.135294118",
+  "bound": "1.15",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.Q",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||Q - 1||_Y <= 2 (1.15)|eta| + (1.15^2 + 1) eta^2 <= 2.31 |eta|",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.xi",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||xi - z||_Y <= 0.51 |eta| and ||xi||_Y <= 1.16",
+  "status": "PASS",
+  "value": "0.5008665",
+  "bound": "0.51",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.F",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||F - 1||_Y < 0.676 |t| on ||l||_Y <= 1.16 (norm of the integral operator, Neumann series)",
+  "status": "PASS",
+  "value": "0.67436271",
+  "bound": "0.676",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.Fs",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "|F(s) - 1| < 0.012 |t| for |s| <= 0.15",
+  "status": "PASS",
+  "value": "0.011253376",
+  "bound": "0.012",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.G",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||(1 - t/L^2) G - 1||_Y <= 0.8 |t|",
+  "status": "PASS",
+  "value": "0.68886505",
+  "bound": "0.8",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.D1",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||D_1 + z||_Y <= 20 (|eta| + |t|)",
+  "status": "PASS",
+  "value": "5.88316 |eta| + 0.804579 |t|",
+  "bound": "20",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.N1",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "||N_1 - f||_Y <= J(2r) + 0.8 (P_0 + 2 C_p r)^2 T_D < 0.55 r",
+  "status": "PASS",
+  "value": "0.40037771 r",
+  "bound": "0.55 r",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.N2",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "|N_2 - s| < 0.4 S_0 at d = 2r",
+  "status": "PASS",
+  "value": "0.028300002",
+  "bound": "0.03",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.dstar",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "d_* = 0.8 (P_0 + C_p r)^2 T_D/(1 - J(r)/r) <= r and C_p d_* < epsilon",
+  "status": "PASS",
+  "value": "d_* = 2.8189e-16, C_p d_* = 1.66315e-10",
+  "bound": "2e-10",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.nl.ell",
+  "prop": "B.4",
+  "section": "S4.3",
+  "statement": "(16/sqrt 2)(m C_g d_* + m^2 C_p d_* ||g_0||_Y) < 0.01, so the scalar l vanishes",
+  "status": "PASS",
+  "value": "7.10353e-07",
+  "bound": "0.01",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.placement",
+  "prop": "B.4(i)",
+  "section": "S4.3",
+  "statement": "|delta|/(kL) <= S_0 = 0.075 and ||P_b - P|| <= C_p d_* < epsilon = 2e-10",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.univalent",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "Re b >= Re p - epsilon > 0",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.graph",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "normal graph: ||C''|| < 407; -10^2 + (epsilon + 53e-5) 407 < -99; 53 epsilon/99 < 0.54 epsilon <= 1e-5",
+  "status": "PASS",
+  "value": "-99.78429",
+  "bound": "-99",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.graph.sign",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "C_b'(theta) . C'(phi) > 10^2 - 53 epsilon - 53 * 407 * 0.54 epsilon > 0",
+  "status": "PASS",
+  "value": "99.9999976597",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.nonconvex",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "the determinant changes by at most 8 (34) epsilon + 4 epsilon^2 < 6e-8 < 14",
+  "status": "PASS",
+  "value": "5.44e-08",
+  "bound": "6e-8",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.disk",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "||P_b|| <= ||P||_Y + epsilon < 34",
+  "status": "PASS",
+  "value": "33.5000000002",
+  "bound": "34",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.ellipse",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "r_+^2 - r_-^2 > 150, |c| <= 136, and 2 (2*68 + 136) epsilon = 544 epsilon < 150",
+  "status": "PASS",
+  "value": "152.6991",
+  "bound": "150",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.geo.disjoint",
+  "prop": "B.4(ii)",
+  "section": "S4.3",
+  "statement": "the domains lie within 34 k + |delta| < 37 k of a_n e, and 2 * 37 k < pi",
+  "status": "PASS",
+  "value": "36.55 k",
+  "bound": "37 k",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.xi",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "|sqrt Q - 1| < 0.01 and |xi| < 2.1 for |x|, |y| <= 1.01, |s| <= 1",
+  "status": "PASS",
+  "value": "2.0165885",
+  "bound": "2.1",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.dxi",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "|d xi/dx| + |d xi/dy| < 1.02",
+  "status": "PASS",
+  "value": "1.0060602",
+  "bound": "1.02",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.K",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "norm of the integral operator on |l| <= 3 is below 4.6",
+  "status": "PASS",
+  "value": "4.5270812",
+  "bound": "4.6",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.F",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "|F - 1 - t F_1| < 22 |t|^2 and |F_1(l)| <= 0.504 |l|^2",
+  "status": "PASS",
+  "value": "21.16, 0.50300903",
+  "bound": "22, 0.504",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.U",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "|U| <= 6, |dU/dx| + |dU/dy| <= 4, |U - U(t = 0)| <= 60 |t|",
+  "status": "PASS",
+  "value": "2.72664, 2.15102, 45.3742",
+  "bound": "6, 4, 60",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.centroid",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "((p_max+1)^2 + r_max (2 p_max + 1))/(r_min^2 - (2 p_max + 1) epsilon) < c_* = 8",
+  "status": "PASS",
+  "value": "7.2822222",
+  "bound": "8",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.CD",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "C_D < 8e4",
+  "status": "PASS",
+  "value": "76705.306",
+  "bound": "8e4",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.tail",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "angular orders beyond three contribute less than 1e-9",
+  "status": "PASS",
+  "value": "2.61491e-13",
+  "bound": "1e-9",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.shift",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "|eta ((1 + eta s)^-3 - 1)| <= 4e-6 for |eta| < 1e-3, |s| <= 1",
+  "status": "PASS",
+  "value": "3.00601e-06",
+  "bound": "4e-6",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.circle",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "the physical interval 0 <= eta <= sqrt(t)/a_1 < 1e-7 and circles of radius 9e-4 stay in |eta| < 1e-3 (a_1 > 3.8)",
+  "status": "PASS",
+  "value": "",
+  "bound": "",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.lead",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "|m_3|/L^3 > (2 pi/12) r_min^4 (0.008)/L^3 > 0.086",
+  "status": "PASS",
+  "value": "0.086322512",
+  "bound": "0.086",
+  "note": ""
+ },
+ {
+  "ident": "offcentre.mom.monotone",
+  "prop": "B.4(iii)",
+  "section": "S4.4",
+  "statement": "(C_D epsilon + 60 pi r_max^2 |t| + 1e-9 + 4e-6 X)/(9e-4) < X for X = |m_3|/L^3 > 0.086",
+  "status": "PASS",
+  "value": "0.017858259",
+  "bound": "0.086",
+  "note": ""
+ }
+]

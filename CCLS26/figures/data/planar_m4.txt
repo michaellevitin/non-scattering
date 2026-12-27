@@ -1,0 +1,5 @@
+Columns of planar_m4.csv: theta, rho, difference, first_order, x, y
+
+Planar non-scattering domain on the branch bifurcating from the unit disk, m = 4, eps = 0.05.
+Domain: r < rho(theta) in the variable y = x / k; the physical domain is k times larger (k in the json file).
+difference = rho - 1 (plotted in planar_m4_difference.pdf); first_order = eps cos(m theta).
